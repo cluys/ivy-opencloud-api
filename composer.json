@@ -1,0 +1,28 @@
+{
+  "name": "joepdooper/ivy-opencloud-api",
+  "description": "Opencloud API plugin for ivy CMS",
+  "type": "ivy-plugin",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Joep Dooper"
+    }
+  ],
+  "require": {
+    "php": ">=8.5.6"
+  },
+  "extra": {
+    "ivy": {
+      "name": "Opencloud API",
+      "type": "integration",
+      "interface": "Cluys\\Plugin\\OpencloudApi\\OpencloudApiPlugin"
+    }
+  },
+  "autoload": {
+    "psr-4": {
+      "Cluys\\Plugin\\OpencloudApi\\": "classes/"
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}
