@@ -30,11 +30,11 @@ class OpencloudApiPlugin implements PluginInterface
     {
         Capsule::schema()->create('opencloud_apis', function (Blueprint $table) {
             $table->increments('id');
-            $table->string('protocol', 50);
-            $table->string('url', 255);
-            $table->integer('port')->nullable();
-            $table->string('username', 255)->nullable();
-            $table->string('password', 255)->nullable();
+            $table->string('name', 255);
+            $table->string('base_url', 2048);
+            $table->string('client_id', 255);
+            $table->string('redirect_uri', 2048)->nullable();
+            $table->string('scopes', 255)->nullable();
             $table->timestamps();
         });
     }
