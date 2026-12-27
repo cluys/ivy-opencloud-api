@@ -1,5 +1,5 @@
 {
-  "name": "joepdooper/ivy-opencloud-api",
+  "name": "cluys/ivy-opencloud-api",
   "description": "Opencloud API plugin for ivy CMS",
   "type": "ivy-plugin",
   "license": "MIT",
